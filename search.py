@@ -7,7 +7,7 @@ def _positions(text: str, pattern: str) -> list[int]:
     """Вернуть все позиции, включая пересекающиеся совпадения."""
     size = len(pattern)
     if not size:
-        return list(range(len(text) + 1))
+        return []
     shifts = {char: size - index - 1 for index, char in enumerate(pattern[:-1])}
     result = []
     start = 0
